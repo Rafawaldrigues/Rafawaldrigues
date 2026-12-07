@@ -10,11 +10,8 @@ Currently **Full Stack Intern at ORV**.
 
 <table>
   <tr>
-    <td valign="top" width="340">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="languages-dark.svg">
-        <img alt="Most used languages" src="languages.svg" width="320">
-      </picture>
+    <td valign="top" width="320">
+      <img alt="Most used languages" src="languages.svg" width="300">
     </td>
     <td valign="top">
     <img src="https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="JAVA">
