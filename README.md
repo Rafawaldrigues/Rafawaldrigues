@@ -12,8 +12,8 @@ Currently **Full Stack Intern at ORV**.
   <tr>
     <td valign="top" width="340">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Rafawaldrigues&layout=compact&langs_count=6&hide=makefile&theme=github_dark">
-        <img alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rafawaldrigues&layout=compact&langs_count=6&hide=makefile&theme=default" width="320">
+        <source media="(prefers-color-scheme: dark)" srcset="languages-dark.svg">
+        <img alt="Most used languages" src="languages.svg" width="320">
       </picture>
     </td>
     <td valign="top">
