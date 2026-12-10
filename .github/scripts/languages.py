@@ -4,7 +4,7 @@ import os
 import urllib.request
 
 USER = "Rafawaldrigues"
-HIDDEN = {"CSS", "Dockerfile", "HTML", "Lex", "Makefile", "Portugol", "Shell", "Yacc"}
+HIDDEN = {"Assembly", "CSS", "Dockerfile", "HTML", "Java", "Kotlin", "Lex", "Makefile", "Portugol", "Shell", "Swift", "Yacc"}
 COLORS = {
     "Assembly": "#6E4C13", "C": "#555555", "C++": "#f34b7d", "CSS": "#663399",
     "HTML": "#e34c26", "Java": "#b07219", "JavaScript": "#f1e05a", "Kotlin": "#A97BFF",
