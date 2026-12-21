@@ -56,3 +56,8 @@ Full Stack Intern at **ORV** and Computer Science student at **UEL**, Brazil (gr
 | **Backend and data** | FastAPI, PostgreSQL, Power BI |
 | **Infrastructure** | Docker, Linux, Git, VPS administration |
 | **Security** | JADX, Android static analysis |
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="snake-dark.svg">
+  <img alt="Contribution graph" src="snake.svg" width="100%">
+</picture>
