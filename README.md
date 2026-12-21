@@ -4,7 +4,7 @@
 
 Full Stack Intern at **ORV** and Computer Science student at **UEL**, Brazil (graduating July 2027). I build and deploy web applications and APIs, and I develop open-source tools for Android security analysis.
 
-[Portfolio](https://rafawaldrigues.github.io) · [LinkedIn](https://www.linkedin.com/in/rafael-guerra-05b042248/) · [waldriguesrafa@gmail.com](mailto:waldriguesrafa@gmail.com) · Portuguese (native) · English (advanced)
+[LinkedIn](https://www.linkedin.com/in/rafael-guerra-05b042248/) · [waldriguesrafa@gmail.com](mailto:waldriguesrafa@gmail.com) · Portuguese (native) · English (advanced)
 
 ## Experience
 
